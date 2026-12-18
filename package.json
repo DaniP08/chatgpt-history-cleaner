@@ -1,0 +1,8 @@
+{
+  "name": "chatgpt-history-cleaner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Conservative browser-console utility for reviewing ordinary ChatGPT conversations",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" }
+}
