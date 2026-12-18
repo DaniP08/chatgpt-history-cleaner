@@ -40,17 +40,4 @@ node --check cleaner.js
 
 Las pruebas cubren rutas, menú de archivado, estado de casillas y reconocimiento de diálogos. No simulan React ni comprueban eliminaciones reales.
 
-## Publicación en GitHub
 
-Crea un repositorio vacío en tu cuenta y descomprime el proyecto. Desde su carpeta:
-
-```bash
-git init
-git add .
-git commit -m "Initial release of ChatGPT History Cleaner"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/chatgpt-history-cleaner.git
-git push -u origin main
-```
-
-Sustituye `TU_USUARIO` por tu nombre de GitHub. Mantén el repositorio privado mientras lo revisas. El proyecto no incluye una licencia: elige una antes de ofrecer permisos de reutilización pública.
